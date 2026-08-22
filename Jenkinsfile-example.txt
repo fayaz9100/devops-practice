@@ -1,0 +1,8 @@
+# Optional reference only.
+# First practice this project with a Jenkins Freestyle project.
+#
+# Build command:
+mvn clean package
+#
+# WAR:
+target/devops-practice.war
